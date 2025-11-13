@@ -1,0 +1,7 @@
+# MCP Weather Server Dependencies
+# 此服务器仅使用Python标准库，无需额外依赖
+
+# 如果需要扩展功能，可以考虑以下依赖：
+# requests>=2.28.0  # 用于调用真实天气API
+# flask>=2.2.0      # 用于更复杂的Web服务
+# pydantic>=1.10.0  # 用于数据验证
